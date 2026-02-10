@@ -44,7 +44,7 @@ def generate_launch_description():
         #     ],
         # ),
         Node(
-            package='ros_ign_bridge',
+            package='ros_gz_bridge',
             executable='parameter_bridge',
             name='bridge_node',
             arguments=[
